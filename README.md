@@ -186,3 +186,4 @@ _Express的Demo例子搜集_
 - [Node + Express + VueJS 1.x 的服务端渲染实践](https://github.com/jrainlau/vue1.x-ssr-demo)
 - [一个简单的例子使用Express+mongoose+passport登录验证](https://github.com/madhums/node-express-mongoose-demo)
 - [基于 Express + TypeScript + SQLite 的邮箱验证码与魔法链接免密登录示例（Mailtrap 邮件 API）](https://github.com/manishgupta412/express-email-otp-login)
+- [Express 5 + Node.js 22 积分墙（Offerwall）示例：服务端签名链接、node:sqlite 账本、回调验签且每笔只入账一次](https://github.com/moonetix/offerwall-express)
