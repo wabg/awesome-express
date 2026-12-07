@@ -187,3 +187,4 @@ _Express的Demo例子搜集_
 - [一个简单的例子使用Express+mongoose+passport登录验证](https://github.com/madhums/node-express-mongoose-demo)
 - [基于 Express + TypeScript + SQLite 的邮箱验证码与魔法链接免密登录示例（Mailtrap 邮件 API）](https://github.com/manishgupta412/express-email-otp-login)
 - [Express 5 + Node.js 22 积分墙（Offerwall）示例：服务端签名链接、node:sqlite 账本、回调验签且每笔只入账一次](https://github.com/moonetix/offerwall-express)
+- [Express 5 + TypeScript 实现的 Sent 消息 Webhook 接收示例：HMAC 签名校验、事件只处理一次，附 Next.js 看板](https://github.com/sentdm-examples/webhook-receivers/tree/main/express)
