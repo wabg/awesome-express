@@ -115,6 +115,7 @@ Awesome Express
 - [@usagerail/node](https://usagerail.com/docs/express) - 给收费 API 用的 Express 中间件（MIT），在请求进入路由前校验 API key、按客户限流并检查用量额度；按请求或 token 计量，套餐对超额用量收费时，每个计费周期结束后把用量发到你自己的 Stripe 账户，由 Stripe 出账。
 - [@logbrew/express](https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-express) - 错误监控与链路追踪中间件（MIT）。`logbrewMiddleware()` 为每个请求创建 span，并延续 W3C `traceparent`；`logbrewErrorHandler()` 把路由里抛出的错误上报到 LogBrew，按问题聚合，并关联同一请求的日志和链路。
 - [waba-raw-hmac](https://github.com/kinverylong-ai/waba-raw-hmac) - 零依赖 Meta WhatsApp Cloud API `X-Hub-Signature-256` 原始请求体恒定时间 HMAC-SHA256 验签中间件（MIT）。内置 `rawBodyCapture` 与 `requireMetaHmac`，密钥缺失时拒绝启动，避免 `JSON.stringify` 重序列化导致验签失效。
+- [express-plandalf](https://github.com/plandalf/express-plandalf) - 适用于 Express 4 和 5 的模板助手（MIT），支持 EJS、Pug 和 Handlebars。在页面中加入购买按钮、内嵌结账和限时倒计时，款项进入你自己的 Stripe 账户。需要 Plandalf 账户。
 
 ## 工具
 
